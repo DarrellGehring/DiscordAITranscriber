@@ -1,0 +1,31 @@
+{
+  "name": "ethan-filter",
+  "version": "1.0.0",
+  "description": "A tiny opt-in Discord rage translator bot using OpenAI for STT, summarization, and TTS.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "check:openai": "tsx src/check-openai.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "ffmpeg-static": "^5.3.0",
+    "openai": "^6.42.0",
+    "opusscript": "^0.0.8",
+    "prism-media": "^1.3.5",
+    "wavefile": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
